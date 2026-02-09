@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Homepage</title>
+
+    <style>
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+        }
+
+        body{
+            font-family: 'Segoe UI', sans-serif;
+            background:#f4f6f8;
+            color:#333;
+        }
+
+        /* HEADER */
+        header{
+            background:linear-gradient(135deg,#0a9396,#005f73);
+            color:white;
+            padding:25px;
+            text-align:center;
+        }
+
+        header h1{
+            letter-spacing:1px;
+        }
+
+        /* NAVBAR */
+        nav{
+            background:#003845;
+            position:sticky;
+            top:0;
+            z-index:1000;
+        }
+
+        nav ul{
+            display:flex;
+            justify-content:center;
+            list-style:none;
+        }
+
+        nav ul li{
+            margin:0;
+        }
+
+        nav ul li a{
+            display:block;
+            padding:15px 25px;
+            color:white;
+            text-decoration:none;
+            transition:0.3s;
+            font-weight:500;
+        }
+
+        nav ul li a:hover{
+            background:#0a9396;
+        }
+
+        /* MAIN SECTION */
+        main{
+            max-width:900px;
+            margin:40px auto;
+            background:white;
+            padding:40px;
+            border-radius:10px;
+            box-shadow:0 4px 10px rgba(0,0,0,0.08);
+            text-align:center;
+        }
+
+        main h2{
+            margin-bottom:15px;
+            color:#005f73;
+        }
+
+        main p{
+            margin-bottom:12px;
+            font-size:17px;
+        }
+
+        /* BUTTON */
+        .btn{
+            display:inline-block;
+            margin-top:15px;
+            padding:12px 22px;
+            background:#0a9396;
+            color:white;
+            text-decoration:none;
+            border-radius:6px;
+            transition:0.3s;
+        }
+
+        .btn:hover{
+            background:#005f73;
+        }
+
+        /* FOOTER */
+        footer{
+            margin-top:40px;
+            background:#003845;
+            color:white;
+            text-align:center;
+            padding:18px;
+        }
+
+        /* MOBILE */
+        @media(max-width:600px){
+            nav ul{
+                flex-direction:column;
+            }
+
+            nav ul li a{
+                text-align:center;
+                border-top:1px solid rgba(255,255,255,0.2);
+            }
+
+            main{
+                margin:20px;
+                padding:25px;
+            }
+        }
+
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>Welcome to My Website</h1>
+    <p>Your personal space on the internet 🚀</p>
+</header>
+
+<nav>
+    <ul>
+        <li><a href="#">Home</a></li>
+        <li><a href="#">About</a></li>
+        <li><a href="#">Contact</a></li>
+    </ul>
+</nav>
+
+<main>
+    <h2>Hello There!</h2>
+
+    <p>
+        This is your homepage. You can introduce yourself, share your skills,
+        post blogs, or even build your portfolio here.
+    </p>
+
+    <p>
+        A good homepage should clearly tell visitors who you are and what you do.
+    </p>
+
+    <a href="#" class="btn">Explore More</a>
+</main>
+
+<footer>
+    <p>&copy; 2026 My Website | Designed with ❤️</p>
+</footer>
+
+</body>
+</html>
